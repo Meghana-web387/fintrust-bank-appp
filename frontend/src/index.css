@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  background-attachment: fixed;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3a5f;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a5080;
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-r from-bank-accent to-emerald-500 text-white font-semibold 
+           py-3 px-6 rounded-xl hover:shadow-lg hover:shadow-bank-accent/25 
+           transition-all duration-300 active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-white/10 text-white font-semibold py-3 px-6 rounded-xl 
+           hover:bg-white/20 transition-all duration-300 border border-white/10;
+  }
+
+  .input-field {
+    @apply w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 
+           text-white placeholder-gray-500 focus:outline-none focus:border-bank-accent/50 
+           focus:ring-1 focus:ring-bank-accent/30 transition-all duration-300;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-bank-accent to-emerald-400 bg-clip-text text-transparent;
+  }
+}
